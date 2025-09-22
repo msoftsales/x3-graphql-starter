@@ -1,0 +1,10 @@
+{
+  "admin": {
+    "clientId": "client-id",
+    "secret": "super-duper-secret",
+    "user": "admin",
+    "lifetime": 300,
+    "url": "http://localhost:8124/xtrem/api",
+    "audience": "SAGEX3_SEED"
+  }
+}
